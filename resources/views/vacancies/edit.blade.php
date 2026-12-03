@@ -1,5 +1,5 @@
 <x-layout :title="'Vacature bewerken: ' . $vacancy->title">
-    <h1>Vacature bewerken: {{ $vacancy->title }}</h1>
+    <h1>Vacature bewerken : {{ $vacancy->title }}</h1>
     <form action="{{ route('vacancies.update', $vacancy) }}" method="POST">
         @csrf
         @method('PUT')
