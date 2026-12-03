@@ -60,7 +60,7 @@ class DatabaseSeeder extends Seeder
             'company_id' => $ah->id,
             'name' => 'Albert Heijn Schipholweg',
             'address' => 'Clothildestraat 551',
-            'description' => 'Wijkwinkel in Haarlem-Oost.'
+            'description' => 'Grote Supermarkt in Haarlem-Oost.'
         ]);
 
         $vacancies = [
