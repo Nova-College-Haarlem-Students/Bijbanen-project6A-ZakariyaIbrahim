@@ -1,7 +1,7 @@
 <x-layout title="Vacatures">
     <h1>Alle Vacatures</h1>
     
-    <a href="{{ route('vacancies.create') }}" class="btn btn-primary mb-3">Nieuwe vacature</a>
+    <a href="{{ route('vacancies.create') }}" class="btn btn-primary mb-3">Nieuwe vacature toevoegen</a>
 
     <form method="GET" action="{{ route('vacancies.index') }}" class="row g-2 mb-4">
         <div class="col-md-5">
@@ -13,7 +13,7 @@
         </div>
         <div class="col-md-4">
             <select name="branch_id" class="form-select">
-                <option value="">-- Alle filialen --</option>
+                <option value="">Alle filialen</option>
                 @foreach($branches as $branch)
                     <option value="{{ $branch->id }}" {{ request('branch_id') == $branch->id ? 'selected' : '' }}>
                         {{ $branch->name }}

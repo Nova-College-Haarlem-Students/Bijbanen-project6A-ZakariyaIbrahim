@@ -2,7 +2,7 @@
     <h1>Alle Filialen</h1>
 
     @if($branches->isEmpty())
-        <p>Geen filiaalen gevonden. </p>
+        <p>Geen filialen gevonden.</p>
     @else
         @foreach($branches as $branch)
             <x-panel title=" " class="branch-panel">
