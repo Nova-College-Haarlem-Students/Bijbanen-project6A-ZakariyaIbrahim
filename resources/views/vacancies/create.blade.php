@@ -24,7 +24,7 @@
             @enderror
         </div>
         <div class="mb-3">
-            <label for="hours_per_week" class="form-label">Uren per week</label>
+            <label for="hours_per_week" class="form-label">Aantal uren per week</label>
             <input type="number"
                    class="form-control @error('hours_per_week') is-invalid @enderror"
                    id="hours_per_week"
@@ -35,7 +35,7 @@
             @enderror
         </div>
         <div class="mb-3">
-            <label for="min_age" class="form-label">Minimale leeftijd</label>
+            <label for="min_age" class="form-label">Minimum leeftijd</label>
             <input type="number" class="form-control" id="min_age" name="min_age" value="{{ old('min_age') }}">
         </div>
         <div class="mb-3">
@@ -56,7 +56,7 @@
             <select class="form-select @error('branch_id') is-invalid @enderror"
                     id="branch_id"
                     name="branch_id">
-                <option value="">-- Kies een filiaal --</option>
+                <option value="">Kies een filiaal</option>
                 @foreach($branches as $branch)
                     <option value="{{ $branch->id }}" {{ old('branch_id') == $branch->id ? 'selected' : '' }}>
                         {{ $branch->name }}
